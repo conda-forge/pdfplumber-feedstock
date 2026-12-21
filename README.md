@@ -187,6 +187,7 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@jsmolic](https://github.com/jsmolic/)
 * [@kellend-git](https://github.com/kellend-git/)
 * [@rxm7706](https://github.com/rxm7706/)
 
